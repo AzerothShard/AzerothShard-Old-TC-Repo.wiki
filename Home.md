@@ -2,7 +2,7 @@ The wiki is located at [http://trinitycore.info](http://trinitycore.info).
 
 You are welcome to create an account and help us improve and extend the wiki.
 
-Read http://www.trinitycore.org/f/topic/37-the-trinitycore-issuetracker-and-you/ before creating a ticket.
+Read http://www.trinitycore.org/f/topic/37-the-trinitycore-issuetracker-and-you/ before creating a ticket.  
 If you have problems with TrinityCore instalation, read http://www.trinitycore.org/f/topic/1518-trouble-with-your-trinity-install-readme-1st-faqs/
 
 Remember our Requirements are:  
