@@ -15,4 +15,4 @@ OpenSSL ≥ 1.0.0
 GCC ≥ 4.7.2 (Linux only)  
 MS Visual Studio ≥ 12 (2013) (Windows only)
 
-In case you choice Linux, we recommend to use Debian 7, it's the Linux we use to test compilations.
+In case you choose Linux, we recommend to use Debian 7, it's the Linux we use to test compilations.
