@@ -8,7 +8,7 @@ If you have problems with TrinityCore instalation, read http://www.trinitycore.o
 Remember our Requirements are:  
 Platform: Linux, Windows or Mac  
 Processor with SSE2 support  
-ACE ≥ 5.8.3 (included for Windows)  
+Boost ≥ 1.4.9
 MySQL ≥ 5.1.0 (included for Windows)  
 CMake ≥ 2.8.11.2 / 2.8.9 (Windows / Linux) 
 OpenSSL ≥ 1.0.0  
