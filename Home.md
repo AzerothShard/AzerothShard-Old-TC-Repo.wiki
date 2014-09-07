@@ -19,8 +19,8 @@ Requirements
 Platform: Linux, Windows or Mac  
 Processor with SSE2 support  
 Boost ≥ 1.4.9  
-MySQL ≥ 5.1.0
-CMake ≥ 2.8.11.2 / 2.8.9 (Windows / Linux) 
+MySQL ≥ 5.1.0  
+CMake ≥ 2.8.11.2 / 2.8.9 (Windows / Linux)  
 OpenSSL ≥ 1.0.0  
 GCC ≥ 4.7.2 (Linux only)  
 MS Visual Studio ≥ 12 (2013) (Windows only)
