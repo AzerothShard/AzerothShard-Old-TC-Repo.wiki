@@ -10,7 +10,7 @@ Issues
 ======
 
 Read [this](http://www.trinitycore.org/f/topic/37-the-trinitycore-issuetracker-and-you/) before creating a ticket.  
-If you have problems with TrinityCore instalation, read http://www.trinitycore.org/f/topic/1518-trouble-with-your-trinity-install-readme-1st-faqs/
+If you have problems with TrinityCore instalation, read http://www.trinitycore.org/f/topic/1518-trouble-with-your-trinity-install-readme-1st-faqs/ and http://www.trinitycore.org/f/topic/10656-updating-or-starting-with-trinitycore-issues/
 
 
 Requirements
