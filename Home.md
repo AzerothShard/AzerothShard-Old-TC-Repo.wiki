@@ -2,7 +2,8 @@ Welcome to the AzerothShard wiki!
 
 to download AzerothShard repository i suggest to use this command:
 
-`git clone -b azerothshard git@github.com:azerothshard/trinitycore.git --depth 5`
+`git clone \
+-b azerothshard git@github.com:azerothshard/trinitycore.git --depth 5`
 
 it will clone only azerothshard branch and only latest 5 commits to avoid long download process
 
